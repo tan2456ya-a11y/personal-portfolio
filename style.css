@@ -91,6 +91,8 @@
     display: none;
     z-index: 999;
 }
+#backToTop.show{
+    display:block;}
 #backToTop:hover{
     background: white;
 }
