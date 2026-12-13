@@ -21,10 +21,10 @@ document.getElementById("contactForm").addEventListener("submit", function(event
 const backToTop = document.getElementById("backToTop");
 window.addEventListener("scroll", function () {
   if (window.scrollY > 300) {
-    backToTop.style.display = "block";
+    backToTop.classList.add("show");
   }
   else {
-    backToTop.style.display = "none";
+    backToTop.classList.remove("show");
   }
 });
 backToTop.addEventListener("click", function () {
