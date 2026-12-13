@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root{--bg:#0c1220;--panel:#141e31;--text:#edf3ff;--muted:#a8b4ca;--accent:#6ee7c2;--line:#28364d}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:90px}body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.7}.header{height:76px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#0c1220ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}.logo{font:700 1.5rem 'Space Grotesk';color:var(--text);text-decoration:none}.logo span{color:var(--accent)}nav{display:flex;gap:28px}nav a{color:var(--muted);text-decoration:none;font-size:.94rem}nav a:hover{color:var(--accent)}.menu-btn{display:none;background:none;border:0;color:var(--text);font-size:1.6rem}.section{padding:95px 10%;max-width:1200px;margin:auto}.hero{min-height:570px;display:flex;align-items:center;justify-content:space-between;gap:40px}.hero-text{max-width:650px}.eyebrow{color:var(--accent);font-size:.78rem;font-weight:700;letter-spacing:3px}.hero h1{font:700 clamp(3rem,8vw,5.5rem)/1.1 'Space Grotesk';margin:12px 0}.hero h2{font:600 clamp(1.2rem,3vw,1.8rem) 'Space Grotesk';color:#c4d1e8}.hero-text>p:not(.eyebrow){color:var(--muted);max-width:600px;margin:20px 0}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;border:1px solid var(--accent);background:var(--accent);color:#07131a;padding:12px 22px;border-radius:8px;font-weight:700;text-decoration:none;cursor:pointer;font:700 .95rem 'DM Sans'}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.outline{background:transparent;color:var(--accent)}.avatar{width:230px;height:230px;flex-shrink:0;border-radius:50%;display:grid;place-items:center;font:700 4rem 'Space Grotesk';color:var(--accent);border:2px solid var(--accent);background:radial-gradient(circle at 30% 30%,#294a58,#17243a 65%);box-shadow:0 0 70px #6ee7c222}.section-title{font:700 clamp(2rem,5vw,3rem) 'Space Grotesk';margin:8px 0 24px}.about-copy{max-width:800px;color:var(--muted)}.info-grid,.skills-grid,.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}.info-grid>div,.skill,.project{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}.info-grid strong,.info-grid span{display:block}.info-grid span,.skill span,.project p{color:var(--muted);font-size:.92rem}.skills-grid{grid-template-columns:repeat(3,1fr)}.skill{font:600 1.1rem 'Space Grotesk'}.skill span{display:block;font:400 .88rem 'DM Sans';margin-top:5px}.project-icon{color:var(--accent);font-weight:700}.project h3{font:600 1.25rem 'Space Grotesk';margin:10px 0}.project p{min-height:75px}.tag{display:inline-block;color:var(--accent);font-size:.78rem;margin-top:16px}.contact{max-width:850px}.contact>p:not(.eyebrow){color:var(--muted)}form{display:grid;gap:14px;margin:25px 0}input,textarea{width:100%;padding:14px 16px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit;resize:vertical}input:focus,textarea:focus{outline:2px solid var(--accent);border-color:transparent}.status{color:var(--accent);min-height:24px}.contact-links{font-size:.85rem;overflow-wrap:anywhere}footer{text-align:center;padding:25px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+@media(max-width:700px){.header{padding:0 6%}.menu-btn{display:block}nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--panel);padding:20px;flex-direction:column;gap:15px;border-bottom:1px solid var(--line)}nav.open{display:flex}.section{padding:70px 7%}.hero{min-height:auto;flex-direction:column-reverse;align-items:flex-start}.avatar{width:140px;height:140px;font-size:2.5rem}.info-grid,.skills-grid,.project-grid{grid-template-columns:1fr}.project p{min-height:0}}
+
+.social-links{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.social-links a{
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 1px solid #38bdf8;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.social-links a:hover{
+    background-color: #38bdf8;
+    color: #0f172a;
+}
+
+/* mobile Responsive design */
+@media(max-width:768px){
+    nav{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+    nav a{
+        font-size: 13px;
+    }
+    .hero{
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 15px;
+    }
+    .section{
+        padding: 40px 15px;
+    }
+    .project-grid{
+        grid-template-columns: 1fr;
+    }
+    .section-title{
+        font-size: 28px;
+    }
+    .social-links{
+        gap: 10px;
+    }
+    .social-links a{
+        padding: 8px 12px;
+    }
+}
+@media(max-width:480px){
+    h1{
+        font-size: 32px;
+    }
+    .hero p{
+        font-size: 14px;
+    }
+    .contactForm{
+        width: 100%;
+    }
+}
+
+.certificate-card .btn{
+    display: inline-block;
+    margin-top: 15px;
+    margin-right: 8px;
+    text-decoration: none;
+    text-align: center;
+}
+
+#backToTop{
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: #38bdf8;
+    color: #0f172a;
+    font-size: 25px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+}
+#backToTop:hover{
+    background: white;
+}
+
+.portfolio-image{
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #38bdf8;
+    margin: 20px auto;
+}
+.portfolio-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-links{
+    display: flex;
+    gap: 12px;
+    margin-top: 18px;
+    flex-wrap: wrap;
+}
+.project-links a{
+    text-decoration: none;
+    color: #38bdf8;
+    border: 1px solid #38bdf8;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+.project-links a:hover{
+    background: #38bdf8;
+    color: #0f172a;
+}
